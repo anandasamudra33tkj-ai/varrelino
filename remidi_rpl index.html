@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aplikasi Web</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f3f3;
+        }
+
+        /* Navbar */
+        .navbar {
+            background: #1e88e5;
+            color: white;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar h1 {
+            margin: 0;
+            font-size: 20px;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 200px;
+            background: #263238;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            padding-top: 60px;
+        }
+
+        .sidebar a {
+            display: block;
+            padding: 15px;
+            color: #fff;
+            text-decoration: none;
+        }
+
+        .sidebar a:hover {
+            background: #37474f;
+        }
+
+        /* Main content */
+        .content {
+            margin-left: 200px;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        @media(max-width: 768px){
+            .sidebar {
+                display: none;
+            }
+            .content {
+                margin-left: 0;
+            }
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h1>Aplikasi Dashboard</h1>
+        <span>Menu</span>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <a href="#">diamond</a>
+        <a href="#">platinum</a>
+        <a href="#">gold</a>
+        <a href="#">silver</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="content">
+        <div class="card">
+            <h2>BOOYAAAHH!</h2>
+            <p>free fire.</p>
+        </div>
+
+        <div class="card">
+            <h2>Data Statistik</h2>
+            <p>Total Pengguna: 88</p>
+            <p>Laporan Masuk: 11</p>
+        </div>
+    </div>
+
+</body>
+</html>
+
+
+
+    
